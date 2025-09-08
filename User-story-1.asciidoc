@@ -41,7 +41,7 @@ Boolean (Giá trị logic): true hoặc false
 
 if: Kiểm tra điều kiện đơn giản.
 
-`<?php
++<?php
 
 $age = 18;
 
@@ -51,7 +51,7 @@ if ($age >= 18) {
 
 }
 
-?>`
+?>+
 
 
 if...else: Kiểm tra và thực hiện 2 hành động dựa trên điều kiện.
@@ -89,53 +89,53 @@ switch ($day) {
 
 for: Lặp qua một số lần xác định.
 
-<?php
+`<?php
 for ($i = 1; $i <= 5; $i++) {
     echo "Số: $i <br>";
 }
-?>
+?>`
 
 
 while: Lặp khi điều kiện đúng.
 
-<?php
+`<?php
 $i = 1;
 while ($i <= 5) {
     echo "Số: $i <br>";
     $i++;
 }
-?>
+?>`
 
 
 do...while: Lặp ít nhất một lần trước khi kiểm tra điều kiện.
 
-<?php
+`<?php
 $i = 1;
 do {
     echo "Số: $i <br>";
     $i++;
 } while ($i <= 5);
-?>
+?>`
 
 4. Hàm (Function)
 
 Hàm là một khối lệnh có tên, dùng để thực hiện một nhiệm vụ nhất định. Cú pháp định nghĩa hàm trong PHP như sau:
 
 Cú pháp định nghĩa hàm:
-function tenHam($thamso1, $thamso2, ...) {
+`function tenHam($thamso1, $thamso2, ...) {
     // Khối lệnh thực hiện
     return $giatri;  // có thể có hoặc không
-}
+}`
 
 
 Ví dụ hàm đơn giản:
 
-<?php
+`<?php
 function xinChao() {
     echo "Xin chào PHP!";
 }
 xinChao(); // Gọi hàm
-?>
+?>`
 
 5. Vai trò của PHP trong phát triển ứng dụng web
 PHP thực hiện các vai trò chính sau trong phát triển ứng dụng web:
