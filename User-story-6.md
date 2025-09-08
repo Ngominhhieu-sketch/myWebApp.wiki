@@ -14,7 +14,7 @@ Chúng ta phải dùng controllers bởi vì:
 
 -Tái sử dụng code: nhiều route có thể gọi chung một controller, hoặc cùng một phương thức với các tham số khác nhau.
 
-**2. Ví dụ trong controllers **
+**2. Ví dụ trong controllers**
 ```
 <?php
 
