@@ -38,7 +38,8 @@ class UserController extends Controller
 }
 ```
 Controller sẽ lấy dữ liệu từ database (thông qua model User) và truyền dữ liệu đó vào view (ví dụ view user/profile) để hiển thị.
-**3. Tổng kết **
+
+**3. Tổng kết**
 
 -Controller giúp phân tách rõ ràng giữa các phần trong ứng dụng web.
 
