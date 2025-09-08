@@ -16,11 +16,12 @@ Kết nối cơ sở dữ liệu: PHP dễ dàng kết nối với các hệ qu�
 
 Khi viết mã PHP, bạn cần sử dụng cặp thẻ PHP:
 
-`<?php
- 
+```
+<?php
     // code PHP
+?>
 
-?>`
+```
 
 2.2 Khai báo biến trong PHP
 
@@ -40,35 +41,32 @@ Boolean (Giá trị logic): true hoặc false
 3.1 Cấu trúc rẽ nhánh (Conditional Statements)
 
 if: Kiểm tra điều kiện đơn giản.
-
-+<?php
-
+```
+<?php
 $age = 18;
-
 if ($age >= 18) {
-
     echo "Bạn đủ tuổi trưởng thành";
-
 }
-
-?>+
-
+?>
+```
 
 if...else: Kiểm tra và thực hiện 2 hành động dựa trên điều kiện.
-
-`<?php
+```
+<?php
 $diem = 7;
 if ($diem >= 5) {
     echo "Đậu";
 } else {
     echo "Rớt";
 }
-?>`
+?>
+```
 
 
 switch...case: Dùng để so sánh giá trị của một biến với nhiều trường hợp.
 
-`<?php
+```
+<?php
 $day = 3;
 switch ($day) {
     case 1:
@@ -83,59 +81,70 @@ switch ($day) {
     default:
         echo "Không xác định";
 }
-?>`
+?>
+```
 
 3.2 Cấu trúc lặp (Loops)
 
 for: Lặp qua một số lần xác định.
 
-`<?php
+```
+<?php
 for ($i = 1; $i <= 5; $i++) {
     echo "Số: $i <br>";
 }
-?>`
+?>
+```
 
 
 while: Lặp khi điều kiện đúng.
 
-`<?php
+```
+<?php
 $i = 1;
 while ($i <= 5) {
     echo "Số: $i <br>";
     $i++;
 }
-?>`
+?>
+```
 
 
 do...while: Lặp ít nhất một lần trước khi kiểm tra điều kiện.
 
-`<?php
+```
+<?php
 $i = 1;
 do {
     echo "Số: $i <br>";
     $i++;
 } while ($i <= 5);
-?>`
+?>
+```
 
 4. Hàm (Function)
 
 Hàm là một khối lệnh có tên, dùng để thực hiện một nhiệm vụ nhất định. Cú pháp định nghĩa hàm trong PHP như sau:
 
 Cú pháp định nghĩa hàm:
-`function tenHam($thamso1, $thamso2, ...) {
+```
+function tenHam($thamso1, $thamso2, ...) {
     // Khối lệnh thực hiện
     return $giatri;  // có thể có hoặc không
-}`
+}
+```
 
 
 Ví dụ hàm đơn giản:
 
-`<?php
+```
+<?php
 function xinChao() {
     echo "Xin chào PHP!";
 }
 xinChao(); // Gọi hàm
-?>`
+?>
+```
 
 5. Vai trò của PHP trong phát triển ứng dụng web
 PHP thực hiện các vai trò chính sau trong phát triển ứng dụng web:
