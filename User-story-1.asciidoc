@@ -51,6 +51,7 @@ if ($age >= 18) {
 ```
 
 if...else: Kiểm tra và thực hiện 2 hành động dựa trên điều kiện.
+
 ```
 <?php
 $diem = 7;
