@@ -16,7 +16,7 @@ public function bookStore(Request $request)
         return response()->json($data);
     }
 ```
-# ** User story 14: Restful API Request Post**
+# **#User story 14: Restful API Request Pos**
 
 POST là gì?
 
