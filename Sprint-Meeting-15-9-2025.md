@@ -20,13 +20,9 @@ use Illuminate\Database\Eloquent\Model;
 
 class Book extends Model
 {
-    protected $fillable = [
-        'bookID',
-        'bookName',
-        'NXB',
-    ];
+    use HasFactory;
+    protected $gaurded = ["id"];
 }
-
 ```
 **# User Story 8: Migration**
 
@@ -41,14 +37,10 @@ php artisan make:migration create_books_table
 
 ```
 ```
-Schema::create('books', function (Blueprint $table) {
-    $table->id(); // Tự động tăng
-    $table->timestamps(); // created_at & updated_at
-    $table->string('bookID');
-    $table->string('bookName');
-    $table->string('NXB');
-});
-
+ Schema::create('book', function (Blueprint $table) {
+            $table->id();
+            $table->timestamps();
+        });
 ```
 **# User Story 9: ORM – Eloquent**
 
@@ -70,28 +62,29 @@ php artisan db:seed
 ```
 Controller – Đọc dữ liệu từ DB
 ```
-public function book() {
-    $books = Book::all(); // Lấy tất cả sách
-    return view('books', compact('books')); // Truyền sang view
+ public function getBookById(Book $book)
+    {
+        return view('book', [
+            'book' => $book
+        ]);
+    }
 }
-
 ```
 Route
 ```
-Route::get('/book', 'App\Http\Controllers\ThuVienController@book');
+Route::get('/books/{book}', [BookController::class, 'getBookById']);
 ```
 View
 ```
-<div>
-    <p>===========================================</p>
-
-    @foreach($books as $book)
-        <div class="row">Mã sách: {{$book->bookID}}</div>
-        <div class="row">Tên sách: {{$book->bookName}}</div>
-        <div class="row">Nhà xuất bản: {{$book->NXB}}</div>
-        <hr>
-    @endforeach
-</div>
+<div class="wrapper">
+    <div class="book-details">
+    <img src="{{ asset(($book->img ?? 'default.jpg')) }}" alt="Book Image" class="book-image">
+        <h1 class="title">{{ $book->title }}</h1>
+        <p class="author">By {{ $book->author }}</p>
+        <div class="description">
+            {{ $book->body }}
+        </div>
+    </div>
 ```
 
  
