@@ -2,19 +2,20 @@
 
 **1.Cài đặt Laravel bằng Composer**
 
-``composer create-project --prefer-dist laravel/laravel Project_name``
+```composer create-project --prefer-dist laravel/laravel Project_name```
 
 **2.Cú pháp PHP cơ bản trong Laravel**
 
 Cấu trúc mở đầu tệp PHP
 
-``<?php``
+```<?php```
 
 Khai báo biến trong Laravel – ví dụ trong Model
 
 Laravel sử dụng các thuộc tính ``$fillable`` và ``$hidden`` trong các Model để kiểm soát dữ liệu:
 
-``protected $fillable = [
+```
+protected $fillable = [
     'name',
     'email',
     'password',
@@ -44,12 +45,12 @@ public function index()
 
     return view('HaiPhongView');
 }
-``
+```
 4.Hàm trong PHP – Method trong Controller
 
 Trong Laravel, các hàm (method) bên trong Controller giúp định nghĩa hành vi khi người dùng truy cập một route cụ thể:
 
-``
+```
 class HieuController extends Controller
 {
     public function index()
@@ -57,5 +58,6 @@ class HieuController extends Controller
         return view('HieuView');
     }
 }
-``
+
+```
  
