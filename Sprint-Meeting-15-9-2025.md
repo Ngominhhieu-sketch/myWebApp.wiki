@@ -1,4 +1,4 @@
-**# User Story 7: Database Model trong Laravel**
+# **User Story 7: Database Model trong Laravel**
 
 Khái niệm
 
@@ -24,7 +24,7 @@ class Book extends Model
     protected $gaurded = ["id"];
 }
 ```
-**# User Story 8: Migration**
+# ** User Story 8: Migration**
 
 Khái niệm
 
@@ -42,7 +42,7 @@ php artisan make:migration create_books_table
             $table->timestamps();
         });
 ```
-**# User Story 9: ORM – Eloquent**
+ # **User Story 9: ORM – Eloquent**
 
 ORM là gì?
 
