@@ -51,13 +51,39 @@ public function index()
 Trong Laravel, các hàm (method) bên trong Controller giúp định nghĩa hành vi khi người dùng truy cập một route cụ thể:
 
 ```
-class HieuController extends Controller
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Book;
+
+use Illuminate\Http\Request;
+
+class BookController extends Controller
 {
-    public function index()
+    public function getAllBooks()
     {
-        return view('HieuView');
+        $books = Book::all();
+
+       
+        foreach ($books as $book) {
+            if (!isset($book->img)) {
+               
+                $book->img = 'default.jpg'; 
+            }
+        }
+    
+        
+        return view('books', ['books' => $books]);
+    }
+
+
+    public function getBookById(Book $book)
+    {
+        return view('book', [
+            'book' => $book
+        ]);
     }
 }
-
 ```
  
