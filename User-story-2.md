@@ -46,7 +46,9 @@ public function index()
 }
 ``
 4.Hàm trong PHP – Method trong Controller
+
 Trong Laravel, các hàm (method) bên trong Controller giúp định nghĩa hành vi khi người dùng truy cập một route cụ thể:
+
 ``
 class HieuController extends Controller
 {
