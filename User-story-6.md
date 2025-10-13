@@ -16,26 +16,25 @@ Chúng ta phải dùng controllers bởi vì:
 
 **2. Ví dụ trong controllers**
 ```
-<?php
-
-namespace App\Http\Controllers;
-
-use App\User;
-use App\Http\Controllers\Controller;
-
-class UserController extends Controller
+class BookController extends Controller
 {
-    /**
-     * Show the profile for the given user.
-     *
-     * @param  int  $id
-     * @return View
-     */
-    public function show($id)
+    public function getAllBooks()
     {
-        return view('user.profile', ['user' => User::findOrFail($id)]);
+        $books = Book::all();
+
+       
+        foreach ($books as $book) {
+            if (!isset($book->img)) {
+               
+                $book->img = 'default.jpg'; 
+            }
+        }
+    
+        
+        return view('books', ['books' => $books]);
     }
-}
+
+
 ```
 Controller sẽ lấy dữ liệu từ database (thông qua model User) và truyền dữ liệu đó vào view (ví dụ view user/profile) để hiển thị.
 
