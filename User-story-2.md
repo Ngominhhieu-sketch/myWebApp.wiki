@@ -25,7 +25,7 @@ protected $hidden = [
     'password',
     'remember_token',
 ];
-``
+```
 3.Cấu trúc điều khiển – Ví dụ trong Controller
 
 Bạn có thể dùng các cấu trúc điều kiện như if...else trong Controller để xử lý logic:
