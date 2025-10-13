@@ -30,7 +30,7 @@ protected $hidden = [
 
 Bạn có thể dùng các cấu trúc điều kiện như if...else trong Controller để xử lý logic:
 
-``
+```
 public function index()
 {
     $tuoi = 16;
