@@ -51,11 +51,17 @@ Trong Laravel, các hàm (method) bên trong Controller giúp định nghĩa hà
 
 ``
 class HieuController extends Controller
+
 {
+
     public function index()
+
     {
+
         return view('HieuView');
+
     }
+
 }
 
 ``
